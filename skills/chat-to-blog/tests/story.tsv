@@ -1,0 +1,4 @@
+against	When I timed Ferry	When I timed the suite again a week later, it was back to 11 minutes, and nobody could say why.
+against	I planted 20 bugs	None of the 20 was a bug that had ever reached a user, but they were easy to plant and quick to check.
+against	You want each test to start clean	The shared database did let two tests see each other's orders for a while, although nobody wrote down which ones.
+elsewhere	To try this on your own suite	The office that Ferry was written in was an odd one, with the kitchen on a different floor and a door that only opened from the inside.

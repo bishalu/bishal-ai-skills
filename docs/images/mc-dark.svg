@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 238" role="img" aria-labelledby="t" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">A multiple-choice question with the recommended answer picked</title>
+<style>
+.b{fill:#161b18;stroke:#36423b;stroke-width:1.5} .h{fill:#eef4f0;font-size:17px;font-weight:650} .s{fill:#9fb0a6;font-size:14px} .w{stroke:#36423b;stroke-width:2;fill:none} .a{stroke:#9fb0a6;stroke-width:2;fill:none}
+.o{fill:none;stroke:#4cc38a;stroke-width:2.5} .t{fill:#173426;stroke:#4cc38a;stroke-width:2} .d{fill:#4cc38a} .c{fill:none;stroke:#4cc38a;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.p{animation:p 6s infinite} @keyframes p{0%,22%{opacity:0}28%,92%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect class="b" x="1" y="1" width="718" height="236" rx="12"/>
+<text class="h" x="28" y="40" >This page is retired, but its old data is still stored.</text>
+<text class="s" x="28" y="64" >Deleting it can't be undone. What should I do with it?</text>
+<rect class="b" x="28" y="84" width="664" height="40" rx="9"/>
+<rect class="t p" x="28" y="84" width="664" height="40" rx="9"/>
+<text class="h" x="72" y="110" >Export, then delete</text>
+<circle class="a" cx="50" cy="104" r="8"/>
+<text class="s" x="676" y="109" text-anchor="end">Recommended</text>
+<g class="p"><circle class="d" cx="50" cy="104" r="5"/></g>
+<rect class="b" x="28" y="132" width="664" height="40" rx="9"/>
+<text class="h" x="72" y="158" >Export only</text>
+<circle class="a" cx="50" cy="152" r="8"/>
+<rect class="b" x="28" y="180" width="664" height="40" rx="9"/>
+<text class="h" x="72" y="206" >Leave it all</text>
+<circle class="a" cx="50" cy="200" r="8"/>
+</svg>

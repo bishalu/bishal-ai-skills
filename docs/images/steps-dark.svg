@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 236" role="img" aria-labelledby="t d" font-family="ui-sans-serif,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<title id="t">The script hands out one step, the agent does it, and a separate judge reads the result</title>
+<desc id="d">The script gives the agent one step. The agent's work goes to a judge in a clean session, and the verdict goes back to the script, which then gives the next step.</desc>
+<style>
+.b{fill:#151c24;stroke:#3a4650;stroke-width:1.5} .h{fill:#e6edf3;font-size:18px;font-weight:650} .s{fill:#9aa7b2;font-size:14px} .w{stroke:#3a4650;stroke-width:2;fill:none}
+.g{fill:none;stroke:#a78bfa;stroke-width:2.5;opacity:0} .dot{fill:#a78bfa;opacity:0}
+.g1{animation:g 9s infinite} .g2{animation:g 9s 3s infinite} .g3{animation:g 9s 6s infinite}
+.d1{animation:x1 9s infinite} .d2{animation:x2 9s infinite} .d3{animation:x3 9s infinite}
+@keyframes g{0%,4%{opacity:0}9%,24%{opacity:1}31%,100%{opacity:0}}
+@keyframes x1{0%,20%{opacity:0;transform:translate(0,0)}22%{opacity:1;transform:translate(0,0)}32%{opacity:1;transform:translate(74px,0)}34%,100%{opacity:0;transform:translate(74px,0)}}
+@keyframes x2{0%,53%{opacity:0;transform:translate(0,0)}55%{opacity:1;transform:translate(0,0)}65%{opacity:1;transform:translate(74px,0)}67%,100%{opacity:0;transform:translate(74px,0)}}
+@keyframes x3{0%,86%{opacity:0;transform:translate(0,0)}87%{opacity:1;transform:translate(0,0)}89%{opacity:1;transform:translate(0,36px)}97%{opacity:1;transform:translate(-610px,36px)}99%{opacity:1;transform:translate(-610px,0)}100%{opacity:0;transform:translate(-610px,0)}}
+@media (prefers-reduced-motion:reduce){.g,.dot{animation:none}}
+</style>
+<path class="w" d="M240 82H314M546 82H620M735 142V178H125V142"/>
+<path d="M308 76l8 6-8 6M614 76l8 6-8 6M119 149l6-8 6 8" fill="none" stroke="#9aa7b2" stroke-width="2"/>
+<rect class="b" x="10" y="22" width="230" height="120" rx="12"/><rect class="b" x="316" y="22" width="230" height="120" rx="12"/><rect class="b" x="622" y="22" width="228" height="120" rx="12"/>
+<rect class="g g1" x="10" y="22" width="230" height="120" rx="12"/><rect class="g g2" x="316" y="22" width="230" height="120" rx="12"/><rect class="g g3" x="622" y="22" width="228" height="120" rx="12"/>
+<text class="h" x="30" y="62">Script</text><text class="s" x="30" y="90">Keeps the order.</text><text class="s" x="30" y="112">Shows one step at a time.</text>
+<text class="h" x="336" y="62">Agent</text><text class="s" x="336" y="90">Does that step,</text><text class="s" x="336" y="112">then asks what is next.</text>
+<text class="h" x="642" y="62">Judge</text><text class="s" x="642" y="90">Reads in a clean session.</text><text class="s" x="642" y="112">Never hears the reasons.</text>
+<text class="s" x="430" y="204" text-anchor="middle">The verdict goes on record. If the text changes, it is judged again.</text>
+<circle class="dot d1" cx="240" cy="82" r="5"/><circle class="dot d2" cx="546" cy="82" r="5"/><circle class="dot d3" cx="735" cy="142" r="5"/>
+</svg>

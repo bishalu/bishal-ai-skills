@@ -1,0 +1,10 @@
+/* The preview's own part: bishal.ai's values for the names figures.css uses, light then dark, and the button that switches them. Change a value on the site first, in src/styles/tokens.css. */
+:root{color-scheme:dark;
+  --void:light-dark(#f6faf7,#062215);--paper:light-dark(#071c12,#faf7f1);--paper-soft:light-dark(#415449,#aec0b5);--ink-2:light-dark(#e6f0e9,#1e392b);--hairline-on-ink:light-dark(rgb(7 28 18/.16),rgb(250 247 241/.14));--content-identity:light-dark(#007742,#ba8aef);
+  --fig-ink:var(--paper);--fig-soft:var(--paper-soft);--fig-ground:var(--void);--fig-light:var(--content-identity);--fig-watch:light-dark(#c26f00,#e9b949);--fig-edge:light-dark(#afc4b7,#3c6350);--fig-box:light-dark(#f2f8f4,#0f2f20);--fig-off:light-dark(#c9d8cf,#2f5543);--fig-stain:#8a5a34;
+  --fig-panel-ground:light-dark(#007742,#021a0f);--fig-panel-ink:light-dark(#ffffff,#faf7f1);--fig-panel-soft:light-dark(#ffffff,#c3d1c9);--fig-panel-light:light-dark(#ffffff,#ba8aef);--fig-panel-watch:light-dark(#ffd166,#e9b949);--fig-panel-edge:light-dark(#8cc9ab,#5b8570);--fig-panel-box:light-dark(#004a2a,#0b2d1d);--fig-panel-off:light-dark(#38916a,#47705c);
+  --font-body:body,system-ui,sans-serif;--font-display:display,system-ui,sans-serif;--font-mono:mono,monospace}
+:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}body{margin:0;background:var(--void)}:focus-visible{outline:2px solid var(--content-identity);outline-offset:3px;border-radius:4px}
+.mode{position:fixed;z-index:9;right:1rem;bottom:1rem;font:600 1rem var(--font-body);color:var(--void);background:var(--paper);border:0;border-radius:99px;padding:.6rem 1.1rem;cursor:pointer}.still~.mode{display:none}@media (min-width:64rem){.still .side.side{height:60rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

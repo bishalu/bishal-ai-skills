@@ -1,0 +1,4 @@
+# scope<TAB>pattern (Python regex)<TAB>the ruling. Only what a pattern can catch: a claim reworded is the fact-checker's job.
+# These rows are examples. Copy this file to resume/banned.tsv, put the candidate's own rulings there, and keep it private: it lists what they will not say.
+page	(?i)\b\d+ (pull requests|PRs)\b	No pull request counts.
+page	(?i)results[- ]driven|proven track record	Padding.
